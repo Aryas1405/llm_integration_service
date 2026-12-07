@@ -4,6 +4,7 @@ import { LlmController } from './llm.controller';
 
 @Module({
   providers: [LlmService],
-  controllers: [LlmController]
+  controllers: [LlmController],
+  exports: [LlmService]
 })
 export class LlmModule {}
